@@ -1,0 +1,16 @@
+Submission title: Back-End Task Manager — UFAZ BEWP 2026
+Hosted application: https://nadirazizov.alwaysdata.net/backend/todolist/
+GitHub repository: https://github.com/n1azizov/todolist-ufaz-fewp-project/tree/main/backend
+Archive to upload: TO-SUBMIT.zip
+
+Technical description:
+1. The application uses PHP 8, MySQLi, HTML5, responsive CSS and vanilla JavaScript.
+2. The original task form and summary are preserved and share one responsive design.
+3. Object-oriented classes represent tasks, subtasks, tags and lookup options.
+4. A service layer enforces business rules, separate from the SQL repository layer.
+5. CRUD supports creating, reading, editing, archiving, restoring and permanent removal.
+6. Server validation checks titles, dd/mm/yyyy dates, lookup values, colors, tags and subtasks.
+7. Prepared statements, transactions, CSRF tokens and escaped output protect requests and pages.
+8. Tasks use categories, five priorities, statuses and colors; task tags form a many-to-many relation.
+9. The summary supports search, filters, sorting, status updates and task reports.
+10. Subtasks save asynchronously; expanded rows show task details and colored task rows.
