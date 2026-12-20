@@ -1,6 +1,6 @@
 Submission title: Back-End Task Manager — UFAZ BEWP 2026
-Hosted application: https://nadirazizov.alwaysdata.net/backend/todolist/
-GitHub repository: https://github.com/n1azizov/todolist-ufaz-fewp-project/tree/main/backend
+Hosted application: https://nadirazizov.alwaysdata.net/todolist/
+GitHub repository: https://github.com/n1azizov/todolist_webapp
 Archive to upload: TO-SUBMIT.zip
 
 Technical description:
