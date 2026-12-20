@@ -2,7 +2,7 @@
 
 A responsive task manager built with PHP and MySQL for the UFAZ Back-End Web Programming project. It keeps task creation and task management in a simple interface, with server-side validation and database-backed task data.
 
-**Live application:** [nadirazizov.alwaysdata.net/backend/todolist](https://nadirazizov.alwaysdata.net/backend/todolist/)
+**Live application:** [nadirazizov.alwaysdata.net/todolist](https://nadirazizov.alwaysdata.net/todolist/)
 
 ## Features
 
